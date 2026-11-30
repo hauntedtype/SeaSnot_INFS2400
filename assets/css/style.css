@@ -21,6 +21,16 @@ header {
     border: 5px solid #90E0EF;
 }
 
+.card-img-top { 
+    width: 100%; height: 220px; object-fit: cover;
+}
+
+.btn {
+  white-space: normal;
+  word-wrap: break-word;
+}
+
+
 /*Widen the tan container without affecting the jumbotron*/
 @media (min-width: 768px) {
     .container {
@@ -29,12 +39,12 @@ header {
     }
 }
 /* Recreation page */
-.recreation-page .card-img-top {
+.recreation-page .marineLife-page .card-img-top {
     height: 220px;
     object-fit: cover;
 }
 
-.recreation-sources li {
+.sources li {
     margin-bottom: 0.5rem;
 }
 
