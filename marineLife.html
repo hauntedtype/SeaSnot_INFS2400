@@ -10,11 +10,11 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
 
-    <title>The Sea Beneath the Snot</title>
+    <title>Recreation | The Sea Beneath the Snot</title>
 </head>
 
 <body>
-    <header class="fixed-top"> <!-- beggining of Nav Bar -->
+    <header class="fixed-top">
         <!-- Nav Bar -->
         <nav class="navbar navbar-expand-lg navbar-light">
             <a class="navbar-brand font-weight-bold" href="home.html"> The Sea Beneath the Snot</a>
@@ -33,10 +33,10 @@
                         <a class="nav-link" href="marineLife.html">Marine Life</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="recreation.html">Recreational Activities</a>
+                        <a class="nav-link active" href="recreation.html" aria-current="page">Recreational Activities</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="daria.html">Fishing Industry</a>
+                        <a class="nav-link" href="daria.HTML">Fishing Industry</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="transportation.html">Transportation</a>
@@ -44,22 +44,73 @@
                 </ul>
             </div>
         </nav>
-    </header> <!-- End of Nav Bar -->
+    </header>
 
-    <div class="container mt-3">
+    <main class="container mt-3 recreation-page">
         <div class="jumbotron bg-white">
-            <h1 class="display-4">The Sea Beneath the Snot</h1>
-            <p class="lead">A website dedicated to raising awareness about the environmental issue of sea snot and its
-                impact on Turkey.</p>
+            <h1 class="display-4">The Impact on Marine Life</h1>
+            <p class="lead">How sea snot affects marine life in the waters surrounding Turkey.</p>
             <hr class="my-4">
-            <p>Explore the cards below to learn more about sea snot and its impact..</p>
+            <p></p>
         </div>
 
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 p-3">
+                    <img class="card-img-top" src="assets/swimming.jpeg" alt="Swimming and recreation along the coast">
+                    <div class="card-body">
+                        <h2 class="h5 card-title">Blanket of Film</h2>
+                        <p class="card-text">Sea snot can attract viruses and bacteria, which can form a 
+                            harmful blanket of film that can suffocate marine life. This substance consumes 
+                            all the oxygen in the water which contributes to the inability to breathe for these marine life.</p>
+                    </div>
+                </div>
+            </div>
 
-    </div> <!-- end of main content container -->
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 p-3">
+                    <img class="card-img-top" src="assets/algaeBoat.jpeg" alt="A boat surrounded by material on the water's surface">
+                    <div class="card-body">
+                        <h2 class="h5 card-title">Immobile Organisms</h2>
+                        <p class="card-text">This mucilage poses the biggest threat to immobile organisms like coral and sponges.
+                            It gets stuck while wrapped around them, suffocating them. Unfortunately, it is difficult to remove with 
+                            its slimy, sticky texture.  </p>
+                    </div>
+                </div>
+            </div>
 
-     <footer class="text-center bg-light p-3 border-top">
-        <p class="mb-0">INFS 2400 | The Sea Beneath the Snot | 2026</p>
-    </footer>
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 p-3">
+                    <img class="card-img-top" src="assets/scuba.jpeg" alt="Scuba diving beneath the sea">
+                    <div class="card-body">
+                        <h2 class="h5 card-title">Breeding Grounds</h2>
+                        <p class="card-text">This sticky substance can trap fish larvae, preventing them from developing properly or outright killing the eggs and larvae. 
+                            This is having a negative impact on the fish population in the Marmara Sea, which is a breeding ground for many species of fish.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
 
+        <section class="card p-3 mb-4" aria-labelledby="community-heading">
+            <div class="card-body">
+                <h2 class="h4" id="community-heading">Our Sustainability Goals</h2>
+                <p class="mb-0">Our primary focus is goal 14: Life Below Water. This will focus on decreasing the amount of amount of marine pollution,
+                    with target 14.1, and protecting the marine ecosystem at large, with target 14.2. Pollution is a major contributor to the formation of sea snot, 
+                    and we hope to reduce the amount of pollution in the Marmara Sea.
+                </p>
+            </div>
+        </section>
+
+        <section class="recreation-sources border-top pt-4 mb-4" aria-labelledby="sources-heading">
+            <h2 class="h5" id="sources-heading">Sources</h2>
+            <ul>
+                <li><a href="https://www.theguardian.com/environment/2021/may/25/turkey-struck-by-sea-snot-because-of-global-heating">The Guardian (2021): Turkey struck by sea snot because of global heating</a></li>
+                <li><a href="https://www.bbc.com/future/article/20250710-the-summer-slime-threatening-turkish-beaches">Nadworny (2025): Sea snot: The noxious plague troubling Istanbul's coast</a></li>
+                <li><a href="https://www.sdgs.org">United Nations Department of Economic and Social Affairs: The 17 goals</a></li>
+            </ul>
+            <a class="btn btn-primary" href="home.html">Back to Home</a>
+        </section>
+    </main>
 </body>
+</html>
