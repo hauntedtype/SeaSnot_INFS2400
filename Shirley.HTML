@@ -2,125 +2,31 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Shirley Saavedra">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Shirley Saavedra" />
 
-    <title>What Is Sea Snot | The Sea Beneath the Snot</title>
-
-    <link rel="stylesheet"
-        href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
-
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css" />
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
-
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
 
-    <style>
-        .sea-snot-page {
-            padding-top: 85px;
-        }
-
-        .sea-snot-page .card-img-top {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            border-radius: 5px;
-        }
-
-        .sea-snot-page .sources a {
-            overflow-wrap: break-word;
-        }
-
-        .sea-snot-page .author-credit {
-            font-size: 1rem;
-            color: #555;
-        }
-
-        @media (max-width: 576px) {
-            .sea-snot-page .display-4 {
-                font-size: 2.2rem;
-            }
-
-            .sea-snot-page .card-img-top {
-                height: 200px;
-            }
-        }
-    </style>
-
-    <script>
-        function fixImage(img, name) {
-            if (!img.dataset.attempt) {
-                img.dataset.attempt = "0";
-            }
-
-            const folders = [
-                "./assets/",
-                "./assets/images/",
-                "./assets/img/",
-                "./images/",
-                "./"
-            ];
-
-            const extensions = [
-                ".jpeg",
-                ".jpg",
-                ".png",
-                ".webp",
-                ".JPEG",
-                ".JPG",
-                ".PNG"
-            ];
-
-            const names = [
-                name,
-                name.toLowerCase()
-            ];
-
-            const paths = [];
-
-            folders.forEach(function (folder) {
-                names.forEach(function (fileName) {
-                    extensions.forEach(function (extension) {
-                        paths.push(folder + fileName + extension);
-                    });
-                });
-            });
-
-            let attempt = Number(img.dataset.attempt);
-
-            if (attempt < paths.length) {
-                img.dataset.attempt = attempt + 1;
-                img.src = paths[attempt];
-            } else {
-                img.onerror = null;
-                img.style.display = "none";
-
-                const message = document.createElement("p");
-                message.className = "text-muted text-center p-3";
-                message.textContent = img.alt + " — Image unavailable.";
-
-                img.parentNode.insertBefore(message, img.nextSibling);
-            }
-        }
-    </script>
+    <title>What is Sea Snot | The Sea Beneath the Snot</title>
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
     <header class="fixed-top">
+        <!-- Nav Bar -->
         <nav class="navbar navbar-expand-lg navbar-light">
 
             <a class="navbar-brand font-weight-bold" href="index.html">
                 The Sea Beneath the Snot
             </a>
 
-            <button type="button"
-                class="navbar-toggler"
+            <button type="button" class="navbar-toggler"
                 data-toggle="collapse"
                 data-target="#myNavMenu"
                 aria-controls="myNavMenu"
@@ -136,10 +42,9 @@
                 <ul class="navbar-nav ml-auto">
 
                     <li class="nav-item">
-                        <a class="nav-link active"
-                            href="seaSnot.html"
+                        <a class="nav-link active" href="seaSnot.html"
                             aria-current="page">
-                            What Is Sea Snot
+                            What is Sea Snot
                         </a>
                     </li>
 
@@ -156,7 +61,7 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="daria.HTML">
+                        <a class="nav-link" href="daria.html">
                             Fishing Industry
                         </a>
                     </li>
@@ -171,336 +76,353 @@
             </div>
         </nav>
     </header>
+    <!-- End of Nav Bar -->
 
-    <!-- Main Content -->
-    <main class="container mt-3 recreation-page sea-snot-page">
+    <main class="container mt-3 mb-5 fishing-page">
 
-        <!-- Introduction -->
         <div class="jumbotron bg-white">
 
-            <h1 class="display-4">What Is Sea Snot?</h1>
+            <h1 class="display-4">What is Sea Snot?</h1>
 
             <p class="lead">
-                Understanding marine mucilage and its impact
-                on Turkey's marine environment.
-            </p>
-
-            <p class="author-credit">
-                Research and content by Shirley Saavedra
-            </p>
-
-            <hr class="my-4">
-
-            <p>
-                Sea snot can appear as a cloudy, yellowish, brown,
-                or gray substance floating on the surface or
-                spreading beneath the water. When large amounts
-                develop, the substance can cover parts of the ocean
-                and create serious problems for marine life.
+                Understanding marine mucilage and its impact on Turkey's marine environment.
             </p>
 
         </div>
 
-        <!-- Information Cards -->
-        <div class="row justify-content-center">
+        <!-- Introduction -->
+        <section class="mt-4" id="sea-snot">
 
-            <!-- Card 1 -->
-            <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="row align-items-center">
 
-                <div class="card h-100 p-3">
+                <div class="col-12 col-lg-6 mb-3 mb-lg-0">
 
-                    <img class="card-img-top"
-                        src="./assets/seaSnot.jpeg"
-                        alt="Sea snot floating on the water's surface"
-                        onerror="fixImage(this, 'seaSnot')">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Mucilage_in_the_Marmara.jpg"
+                        class="img-fluid rounded w-100"
+                        alt="Sea snot in the Sea of Marmara">
 
-                    <div class="card-body">
+                    <p class="small text-muted mt-1 mb-0">
+                        Photo: Ceylan Yüceoral / VOA, public domain
+                    </p>
 
-                        <h2 class="h5 card-title">
-                            What Is Sea Snot?
-                        </h2>
+                </div>
 
-                        <p class="card-text">
-                            Sea snot, scientifically known as marine
-                            mucilage, is a thick, sticky, mucus-like
-                            substance that forms in seawater.
-                        </p>
+                <div class="col-12 col-lg-6">
 
-                        <p class="card-text">
-                            It is made up of organic material, including
-                            substances released by microscopic marine
-                            organisms such as phytoplankton. These
-                            organisms are a natural part of the marine
-                            ecosystem, but certain environmental
-                            conditions can cause large amounts of
-                            mucilage to accumulate in the water.
-                        </p>
+                    <h2>What is Sea Snot?</h2>
 
-                        <small class="text-muted">
-                            (Yetilmezsoy, 2021)
-                        </small>
+                    <p>
+                        Sea snot, scientifically known as marine
+                        mucilage, is a thick, sticky, mucus-like
+                        substance that forms in seawater.
+                    </p>
 
-                    </div>
+                    <p>
+                        It is made up of organic material, including
+                        substances released by microscopic marine
+                        organisms such as phytoplankton. These organisms
+                        are a natural part of the marine ecosystem,
+                        but certain environmental conditions can cause
+                        large amounts of mucilage to accumulate in
+                        the water.
+                    </p>
+
+                    <p class="mb-0">
+                        Sea snot can appear as a cloudy, yellowish,
+                        brown, or gray substance floating on the
+                        surface or spreading beneath the water.
+                        When large amounts develop, it can create
+                        serious problems for marine life.
+                    </p>
+
+                    <p class="small text-muted mt-2">
+                        (Yetilmezsoy, 2021)
+                    </p>
+
                 </div>
             </div>
 
-            <!-- Card 2 -->
-            <div class="col-12 col-md-6 col-lg-4 mb-4">
-
-                <div class="card h-100 p-3">
-
-                    <img class="card-img-top"
-                        src="./assets/closeSeaSnot.jpeg"
-                        alt="A close-up of marine mucilage on the water"
-                        onerror="fixImage(this, 'closeSeaSnot')">
-
-                    <div class="card-body">
-
-                        <h2 class="h5 card-title">
-                            How Does It Form?
-                        </h2>
-
-                        <p class="card-text">
-                            Sea snot can develop when marine organisms
-                            respond to environmental changes, including
-                            warmer water temperatures, excessive
-                            nutrients, and pollution.
-                        </p>
-
-                        <p class="card-text">
-                            Wastewater, agricultural runoff, and
-                            industrial activities can introduce
-                            additional nutrients into the water,
-                            especially nitrogen and phosphorus.
-                            These conditions can encourage the growth
-                            of phytoplankton and the production of
-                            sticky organic substances.
-                        </p>
-
-                        <small class="text-muted">
-                            (Yetilmezsoy, 2021)
-                        </small>
-
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 3 -->
-            <div class="col-12 col-md-6 col-lg-4 mb-4">
-
-                <div class="card h-100 p-3">
-
-                    <img class="card-img-top"
-                        src="./assets/seaSnotSteps.jpeg"
-                        alt="Steps leading into water covered in sea snot"
-                        onerror="fixImage(this, 'seaSnotSteps')">
-
-                    <div class="card-body">
-
-                        <h2 class="h5 card-title">
-                            Why Is It a Problem in Turkey?
-                        </h2>
-
-                        <p class="card-text">
-                            Turkey experienced a major sea snot
-                            outbreak in the Sea of Marmara in 2021.
-                            This sea connects the Black Sea and the
-                            Aegean Sea and is surrounded by heavily
-                            populated and industrialized areas.
-                        </p>
-
-                        <p class="card-text">
-                            Pollution, rising water temperatures,
-                            and environmental conditions contributed
-                            to the buildup of marine mucilage.
-                            Large areas of the sea were covered
-                            with thick layers of the substance,
-                            affecting both surface and underwater
-                            environments.
-                        </p>
-
-                        <small class="text-muted">
-                            (Karadurmuş &amp; Sarı, 2022)
-                        </small>
-
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- Marine Life Section -->
-        <section class="card p-3 mb-4"
-            aria-labelledby="marine-heading">
-
-            <div class="card-body">
-
-                <h2 class="h4" id="marine-heading">
-                    How Does Sea Snot Affect Marine Life?
-                </h2>
-
-                <p>
-                    When large amounts of sea snot accumulate,
-                    the material can cover underwater habitats,
-                    interfere with oxygen availability, and
-                    affect organisms living in the water.
-                </p>
-
-                <p>
-                    Fish, shellfish, and other marine animals may
-                    struggle to survive when oxygen levels decrease.
-                    Sea snot can also cover organisms living on the
-                    seafloor, making it difficult for them to survive.
-                </p>
-
-                <p>
-                    These environmental problems can also affect
-                    local fishing communities and contribute to
-                    economic losses.
-                </p>
-
-                <small class="text-muted">
-                    (Karadurmuş &amp; Sarı, 2022;
-                    Yıldız &amp; Gönülal, 2021)
-                </small>
-
-                <div class="mt-3">
-                    <a class="btn btn-outline-primary"
-                        href="marineLife.html">
-                        Learn More About Marine Life
-                    </a>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Importance Section -->
-        <section class="card p-3 mb-4"
-            aria-labelledby="community-heading">
-
-            <div class="card-body">
-
-                <h2 class="h4" id="community-heading">
-                    Why Is It Important to Understand Sea Snot?
-                </h2>
-
-                <p>
-                    Understanding sea snot shows how human activities
-                    can affect our oceans. Pollution and environmental
-                    changes do not just affect marine animals but can
-                    also impact the communities that depend on the
-                    ocean for their livelihoods.
-                </p>
-
-                <p class="mb-0">
-                    By educating people about marine mucilage,
-                    we can help raise awareness about the importance
-                    of protecting marine ecosystems, reducing
-                    pollution, and keeping our oceans healthy
-                    for future generations.
-                </p>
-
-            </div>
-        </section>
-
-        <!-- United Nations Goal 14 -->
-        <section class="card p-3 mb-4"
-            aria-labelledby="sdg-heading">
-
-            <div class="card-body">
-
-                <h2 class="h4" id="sdg-heading">
-                    UN Sustainable Development Goal 14:
-                    Life Below Water
-                </h2>
-
-                <p>
-                    Our website project connects to the United
-                    Nations Sustainable Development Goal 14,
-                    also known as Life Below Water.
-                </p>
-
-                <p>
-                    This goal focuses on protecting oceans and
-                    marine life while promoting the sustainable
-                    use of marine resources. By educating people
-                    about sea snot and the environmental problems
-                    affecting Turkey's Sea of Marmara, our website
-                    can help raise awareness about marine pollution
-                    and the importance of protecting our oceans.
-                </p>
-
-                <small class="text-muted">
-                    (United Nations, n.d.)
-                </small>
-
-                <div class="mt-3">
-                    <a class="btn btn-outline-primary"
-                        href="https://sdgs.un.org/goals/goal14"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        Learn More About Goal 14
-                    </a>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Research Sources -->
-        <section class="sources border-top pt-4 mb-4"
-            aria-labelledby="sources-heading">
-
-            <h2 class="h5" id="sources-heading">
-                Research Sources
+            <h2 class="text-center mt-5 mb-4">
+                Understanding Sea Snot
             </h2>
 
-            <ul>
+            <div class="row justify-content-center">
 
-                <li class="mb-3">
-                    <a href="https://doi.org/10.3906/zoo-2108-14"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        Karadurmuş &amp; Sarı (2022):
-                        Marine mucilage in the Sea of Marmara
-                        and its effects on the marine ecosystem:
-                        Mass deaths.
-                    </a>
-                </li>
+                <!-- First Card -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
 
-                <li class="mb-3">
+                    <div class="card h-100 p-2 p-md-3">
+
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Mucilage_in_the_Marmara_%282%29.jpg"
+                            class="card-img-top"
+                            alt="Marine mucilage in the Sea of Marmara">
+
+                        <p class="small text-muted mt-1">
+                            <a href="https://commons.wikimedia.org/wiki/File:Mucilage_in_the_Marmara_(2).jpg"
+                                target="_blank" rel="noopener noreferrer">
+                                Photo source and credits
+                            </a>
+                        </p>
+
+                        <div class="card-body">
+
+                            <h3 class="h5 card-title">
+                                How Does It Form?
+                            </h3>
+
+                            <p class="card-text">
+                                Sea snot can develop when marine
+                                organisms respond to environmental
+                                changes, including warmer water
+                                temperatures, excessive nutrients,
+                                and pollution.
+                            </p>
+
+                            <p class="card-text">
+                                Wastewater, agricultural runoff,
+                                and industrial activities can
+                                introduce additional nutrients
+                                into the water, especially nitrogen
+                                and phosphorus.
+                            </p>
+
+                            <p class="small text-muted">
+                                (Yetilmezsoy, 2021)
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Second Card -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+
+                    <div class="card h-100 p-2 p-md-3">
+
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Deniz_salyas%C4%B1_04.jpg"
+                            class="card-img-top"
+                            alt="Marine mucilage around Istanbul, Turkey">
+
+                        <p class="small text-muted mt-1">
+                            <a href="https://commons.wikimedia.org/wiki/File:Deniz_salyas%C4%B1_04.jpg"
+                                target="_blank" rel="noopener noreferrer">
+                                Photo source and credits
+                            </a>
+                        </p>
+
+                        <div class="card-body">
+
+                            <h3 class="h5 card-title">
+                                Why Is It a Problem in Turkey?
+                            </h3>
+
+                            <p class="card-text">
+                                Turkey experienced a major sea snot
+                                outbreak in the Sea of Marmara in 2021.
+                                This sea connects the Black Sea and
+                                the Aegean Sea and is surrounded by
+                                heavily populated and industrialized
+                                areas.
+                            </p>
+
+                            <p class="card-text">
+                                Pollution, rising water temperatures,
+                                and environmental conditions contributed
+                                to the buildup of marine mucilage.
+                            </p>
+
+                            <p class="small text-muted">
+                                (Karadurmuş &amp; Sarı, 2022)
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Third Card -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+
+                    <div class="card h-100 p-2 p-md-3">
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h3 class="h5 card-title">
+                                How Does It Affect Marine Life?
+                            </h3>
+
+                            <p class="card-text">
+                                When large amounts of sea snot
+                                accumulate, the material can cover
+                                underwater habitats, interfere with
+                                oxygen availability, and affect
+                                organisms living in the water.
+                            </p>
+
+                            <p class="card-text">
+                                Fish, shellfish, and other marine
+                                animals may struggle to survive
+                                when oxygen levels decrease.
+                                Sea snot can also affect local
+                                fishing communities and contribute
+                                to economic losses.
+                            </p>
+
+                            <p class="small text-muted">
+                                (Karadurmuş &amp; Sarı, 2022;
+                                Yıldız &amp; Gönülal, 2021)
+                            </p>
+
+                            <div class="mt-auto">
+
+                                <a href="marineLife.html"
+                                    class="btn btn-primary btn-block mb-2">
+                                    Learn More About Marine Life
+                                </a>
+
+                                <a href="daria.html"
+                                    class="btn btn-outline-primary btn-block">
+                                    Explore the Fishing Industry
+                                </a>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Why This Matters -->
+            <div class="card p-3 mt-2 mb-4">
+
+                <div class="card-body">
+
+                    <h2 class="h4">
+                        Why Is It Important to Understand Sea Snot?
+                    </h2>
+
+                    <p>
+                        Understanding what sea snot is and how it
+                        develops is important because it shows how
+                        human activities can affect our oceans.
+                        Pollution and environmental changes do not
+                        just affect marine animals but can also
+                        impact the communities that depend on the
+                        ocean for their livelihoods.
+                    </p>
+
+                    <p class="mb-0">
+                        By educating people about marine mucilage,
+                        we can help raise awareness about the
+                        importance of protecting marine ecosystems,
+                        reducing pollution, and keeping our oceans
+                        healthy for future generations.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- United Nations Goal 14 -->
+            <div class="card p-3 mt-2 mb-4">
+
+                <div class="card-body">
+
+                    <h2 class="h4">
+                        Sustainable Development Goal 14: Life Below Water
+                    </h2>
+
+                    <p>
+                        Our website project connects to the United
+                        Nations Sustainable Development Goal 14,
+                        also known as Life Below Water.
+                        This goal focuses on protecting oceans
+                        and marine life while promoting the
+                        sustainable use of marine resources.
+                    </p>
+
+                    <p>
+                        By educating people about sea snot and
+                        the environmental problems affecting
+                        Turkey's Sea of Marmara, our website
+                        can help raise awareness about marine
+                        pollution and the importance of
+                        protecting our oceans.
+                    </p>
+
                     <a href="https://sdgs.un.org/goals/goal14"
                         target="_blank"
-                        rel="noopener noreferrer">
-                        United Nations (n.d.):
-                        Sustainable Development Goal 14:
-                        Life Below Water.
+                        rel="noopener noreferrer"
+                        class="btn btn-outline-primary">
+
+                        Learn More About Goal 14
+
                     </a>
-                </li>
 
-                <li class="mb-3">
-                    <a href="https://tuba.gov.tr/en/publications/non-periodical-publications/science-and-thought-series-1/ecology-of-the-marmara-sea-formation-and-interactions-of-marine-mucilage-and-recommendations-for-solutions/tears-of-marmara-sea-mucilage"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        Yetilmezsoy (2021):
-                        Tears of Marmara: Sea mucilage.
-                    </a>
-                </li>
+                </div>
+            </div>
 
-                <li class="mb-3">
-                    <a href="https://blackmeditjournal.org/volumes-archive/vol-27-2021/vol-27-2021-no-2/sea-snot-and-its-impacts-on-the-fisheries-in-the-sea-of-marmara-and-its-adjacent-waters/"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        Yıldız &amp; Gönülal (2021):
-                        Sea snot and its impacts on the fisheries
-                        in the Sea of Marmara and its adjacent waters.
-                    </a>
-                </li>
+            <!-- Sources -->
+            <section class="border-top pt-4 mb-3">
 
-            </ul>
+                <h2 class="h5">Sources</h2>
 
-            <a class="btn btn-primary" href="index.html">
-                Back to Home
-            </a>
+                <ul>
+
+                    <li class="mb-2">
+                        <a href="https://doi.org/10.3906/zoo-2108-14"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Karadurmuş &amp; Sarı (2022):
+                            Marine mucilage in the Sea of Marmara
+                            and its effects on the marine ecosystem:
+                            Mass deaths
+
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="https://tuba.gov.tr/en/publications/non-periodical-publications/science-and-thought-series-1/ecology-of-the-marmara-sea-formation-and-interactions-of-marine-mucilage-and-recommendations-for-solutions/tears-of-marmara-sea-mucilage"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Yetilmezsoy (2021):
+                            Tears of Marmara: Sea mucilage
+
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="https://blackmeditjournal.org/volumes-archive/vol-27-2021/vol-27-2021-no-2/sea-snot-and-its-impacts-on-the-fisheries-in-the-sea-of-marmara-and-its-adjacent-waters/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Yıldız &amp; Gönülal (2021):
+                            Sea snot and its impacts on the fisheries
+                            in the Sea of Marmara and its adjacent waters
+
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="https://sdgs.un.org/goals/goal14"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            United Nations:
+                            Sustainable Development Goal 14 –
+                            Life Below Water
+
+                        </a>
+                    </li>
+
+                </ul>
+
+                <a class="btn btn-primary" href="index.html">
+                    Back to Home
+                </a>
+
+            </section>
 
         </section>
 
@@ -509,20 +431,12 @@
     <!-- Footer -->
     <footer class="text-center bg-light p-3 border-top">
 
-        <p class="mb-1">
-            INFS 2400 | Global Website Project | Sea Snot in Turkey
-        </p>
-
-        <p class="mb-1">
-            What Is Sea Snot?
-        </p>
-
-        <p class="mb-1 font-weight-bold">
-            Research and Content by Shirley Saavedra
+        <p class="mb-0">
+            INFS 2400 | Shirley Saavedra | Sea Snot in Turkey | What is Sea Snot
         </p>
 
         <p class="mb-0">
-            Middle Tennessee State University | Fall 2026
+            Created by Shirley Saavedra
         </p>
 
     </footer>
